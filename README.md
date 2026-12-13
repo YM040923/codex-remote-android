@@ -1,5 +1,8 @@
 # Codex Remote for Android
 
+> **[项目演变与接手指南](docs/PROJECT_HISTORY.md)** · 用于从手机查看并继续远端 Codex 任务的 Android 客户端。项目分组取自远端任务的工作目录，本机安装应用并不等于迁移会话。
+
+
 [![Android CI](https://github.com/YM040923/codex-remote-android/actions/workflows/android.yml/badge.svg)](https://github.com/YM040923/codex-remote-android/actions/workflows/android.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
